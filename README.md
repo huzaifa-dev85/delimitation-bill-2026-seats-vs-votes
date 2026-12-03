@@ -43,4 +43,4 @@ An Excel project (Power Query, Power Pivot / DAX, Filled Map) analysing how the
 - PRS Bill Track: The Delimitation (Second) Bill, 2026
 - News reports: SCC Online, The News Minute, CJP, ANI
 
-Data in `/data` is from PRS; used here for educational analysis.
+Data is from PRS; used here for educational analysis.
