@@ -3,7 +3,7 @@
 An Excel project (Power Query, Power Pivot / DAX, Filled Map) analysing how the
 2026 delimitation bills change Lok Sabha seat allocation across 35 States/UTs.
 
-![Dashboard](images/dashboard.png)
+![Dashboard](E:\My Shit\delimitation-2026-analysis\image)
 
 ## Questions
 1. Does the new bill hurt the South?
